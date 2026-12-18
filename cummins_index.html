@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cummins India: what happened, in plain English</title>
+<meta name="claude:search" content="A one-page visual dashboard that explains the equity valuation of Cummins India, an engine and generator maker, to non-finance readers. It shows sales growth, profit margins, cash conversion, what the share price assumes and three future scenarios. Similar to an equity research note or stock explainer.">
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f8fa;--panel:#fff;--ink:#14213d;--mute:#566377;--line:#dbe2ea;--co:#1b7a58;--px:#bf3f2c;--acc:#2f6690;--soft:#e8eef4;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1720;--panel:#17212c;--ink:#e8eef4;--mute:#a0b0c2;--line:#2a3745;--co:#4cc29a;--px:#ef7a68;--acc:#7db3dd;--soft:#1f2c39}}
+:root[data-theme="dark"]{--bg:#0f1720;--panel:#17212c;--ink:#e8eef4;--mute:#a0b0c2;--line:#2a3745;--co:#4cc29a;--px:#ef7a68;--acc:#7db3dd;--soft:#1f2c39}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.6 "Public Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+main{max-width:880px;margin:0 auto;padding:2.2rem 1.2rem 3rem}
+h1{font-size:clamp(1.9rem,5.2vw,3.1rem);line-height:1.1;font-weight:800;margin:.2rem 0 1rem;letter-spacing:-.01em}
+h2{font-size:1.5rem;line-height:1.2;font-weight:800;margin:0 0 .6rem}
+p{margin:.4rem 0 .9rem;max-width:62ch}
+section{border-top:2px solid var(--line);padding:2rem 0 .6rem;margin-top:1.8rem}
+.who{color:var(--mute);font-size:.95rem}
+.cmp{margin:1.4rem 0 .6rem}
+.row{display:grid;grid-template-columns:minmax(0,1fr);gap:.25rem;margin:.9rem 0}
+.row b{font-weight:600}
+.track{display:flex;align-items:center;gap:.7rem}
+.fill{height:34px;border-radius:4px;transition:width .5s}
+.val{font-weight:800;font-size:1.5rem;white-space:nowrap}
+.px{background:var(--px)}.co{background:var(--co)}.ac{background:var(--acc)}.mu{background:var(--line)}
+.big{font-size:1.2rem;font-weight:600;max-width:58ch}
+ul{padding-left:1.2rem;max-width:62ch}li{margin:.4rem 0}
+.tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin:.8rem 0}
+button{font:inherit;font-weight:600;padding:.5rem .9rem;border:2px solid var(--line);background:var(--panel);color:var(--ink);border-radius:6px;cursor:pointer}
+button[aria-pressed="true"]{border-color:var(--acc);background:var(--soft)}
+button:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:1.1rem 1.2rem;margin:.8rem 0}
+.cols{display:flex;align-items:flex-end;gap:.6rem;height:210px;padding-top:1.6rem}
+.col{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;min-width:0}
+.col .bar{width:100%;background:var(--acc);border-radius:4px 4px 0 0;transition:height .5s}
+.col .n{font-weight:600;font-size:.9rem;margin-bottom:.2rem}
+.col .y{color:var(--mute);font-size:.85rem;margin-top:.3rem}
+.cap{color:var(--mute);font-size:.92rem}
+.pair{display:grid;gap:.3rem;margin:1.1rem 0}
+.pair .t{font-weight:600}
+.mini{display:flex;align-items:center;gap:.6rem}
+.mini .fill{height:22px}
+.mini span{font-size:.92rem;min-width:3rem;color:var(--mute)}
+.mini em{font-style:normal;font-weight:800}
+.say{font-size:1.9rem;font-weight:800;line-height:1.15;margin:.6rem 0 .2rem}
+.ref{position:relative}
+.ref i{position:absolute;top:-6px;bottom:-6px;left:calc(100% - 7.5rem);width:0;border-left:3px dashed var(--px)}
+.refl{color:var(--px);font-size:.88rem;font-weight:600}
+details{border-bottom:1px solid var(--line);padding:.6rem 0;max-width:62ch}
+summary{font-weight:600;cursor:pointer}
+details p{margin:.4rem 0 0}
+footer{border-top:2px solid var(--line);margin-top:2.4rem;padding-top:1rem;color:var(--mute);font-size:.88rem}
+@media (max-width:520px){.mini span{min-width:2.6rem;font-size:.85rem}.val{font-size:1.2rem}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<p class="who">Janvi Solanki, MSc Financial Analytics, Queen’s University Belfast (GIFT City). ACCA: 5 papers cleared. Data as of 21 October 2026.</p>
+<h1>Cummins India makes the engines that keep the lights on. Its shares may have run too far.</h1>
+<p>This page explains, without finance jargon, what happened to the company and why my valuation work ends in a SELL.</p>
+
+<div class="cmp">
+ <div class="row"><b>Share price on 21 October 2026</b><div class="track"><div class="fill px" style="width:calc(100% - 7.5rem)"></div><span class="val" style="color:var(--px)">₹4,600</span></div></div>
+ <div class="row"><b>What I think one share is worth</b><div class="track"><div class="fill co" style="width:calc((100% - 7.5rem)*.427)"></div><span class="val" style="color:var(--co)">₹1,965</span></div></div>
+</div>
+<p class="big">The shares cost about 2.3 times what I think they are worth. If I am right, the price would have to fall about 57% to match the business.</p>
+
+<section>
+<h2>The company in 30 seconds</h2>
+<ul>
+<li>It builds engines and generator sets. When the power grid fails, these machines keep hospitals, data centres, factories and buildings running.</li>
+<li>The US company Cummins Inc. owns 51%. Its technology and brand are the main edge over rivals.</li>
+<li>Yearly sales are ₹121.4 billion (year to March 2026). It has almost no debt and ₹38.7 billion in cash. This is a strong, safe company.</li>
+<li>Data centres are the biggest source of new orders.</li>
+</ul>
+<p>So my SELL is about the price, not about the quality of the business.</p>
+</section>
+
+<section>
+<h2>It has grown fast</h2>
+<div class="tabs" role="group" aria-label="Choose a measure">
+<button id="b-rev" aria-pressed="true">Sales</button><button id="b-eps" aria-pressed="false">Profit per share</button>
+</div>
+<div class="panel"><div class="cols" id="chart"></div><p class="cap" id="chartcap"></p></div>
+</section>
+
+<section>
+<h2>Where did the extra profit come from?</h2>
+<p>Out of every ₹100 the company sells, it keeps more than before: ₹14.8 in 2021, ₹21.3 in 2026. The surprise is how it got there.</p>
+<div class="pair"><div class="t">Left after making the product (per ₹100 of sales)</div>
+ <div class="mini"><span>2021</span><div class="fill mu" style="width:35.9%"></div><em>₹35.9</em></div>
+ <div class="mini"><span>2026</span><div class="fill ac" style="width:36.4%"></div><em>₹36.4</em></div>
+ <div class="cap">Barely changed. It is not selling at better prices.</div></div>
+<div class="pair"><div class="t">Office and selling costs (per ₹100 of sales)</div>
+ <div class="mini"><span>2021</span><div class="fill mu" style="width:11.7%"></div><em>₹11.7</em></div>
+ <div class="mini"><span>2026</span><div class="fill ac" style="width:6.5%"></div><em>₹6.5</em></div>
+ <div class="cap">This fell a lot. It explains almost all of the gain.</div></div>
+<div class="pair"><div class="t">Operating profit kept (per ₹100 of sales)</div>
+ <div class="mini"><span>2021</span><div class="fill mu" style="width:14.8%"></div><em>₹14.8</em></div>
+ <div class="mini"><span>2026</span><div class="fill co" style="width:21.3%"></div><em>₹21.3</em></div></div>
+<p>A cost can only be cut once. Analysts already expect the profit kept to dip to ₹18.5 this year. I assume ₹20 in the long run. The market price needs it to stay above ₹21.</p>
+</section>
+
+<section>
+<h2>Profit is not the same as cash</h2>
+<p>For every ₹100 of profit it reported, how much cash actually came in?</p>
+<div class="panel"><div class="cols" id="cash"></div><p class="cap">In 2021 it was ₹124. Customers now take 77 days to pay, up from 68 days in 2023, so cash is stuck waiting to be collected.</p></div>
+<p>Fast growth makes this worse, because the company has to fund more unpaid bills as it sells more.</p>
+</section>
+
+<section>
+<h2>What is today’s price betting on?</h2>
+<p>A share is worth the cash it will pay out in future, adjusted for waiting. The key question is: what yearly return do investors accept? A lower return means a higher price today. Pick one and see.</p>
+<div class="tabs" id="rates" role="group" aria-label="Yearly return investors accept"></div>
+<div class="panel">
+ <div class="say" id="rv"></div>
+ <div class="track ref" style="margin:1rem 0 .4rem"><div class="fill ac" id="rbar" style="width:0"></div><span class="val" id="rval"></span><i></i></div>
+ <p class="refl">Dashed line: today’s price, ₹4,600</p>
+ <p id="rt"></p>
+</div>
+<p class="cap">Values come from my cash flow model with long-run growth of 6%. This is the cash flow method alone, so 11.7% shows ₹1,983 and not the blended ₹1,965. Government bonds pay about 7.1%. I use 11.7% because a company share is riskier than a bond.</p>
+</section>
+
+<section>
+<h2>Three possible futures</h2>
+<div class="pair"><div class="t">Bad case</div><div class="track ref"><div class="fill px" style="width:calc((100% - 7.5rem)*.271)"></div><span class="val">₹1,248</span><i></i></div><div class="cap">Profit kept falls to ₹17, investors want 12.5% a year. That is 73% below today’s price.</div></div>
+<div class="pair"><div class="t">My main case</div><div class="track ref"><div class="fill ac" style="width:calc((100% - 7.5rem)*.431)"></div><span class="val">₹1,983</span><i></i></div><div class="cap">Profit kept settles at ₹20, investors want 11.7%. That is 57% below.</div></div>
+<div class="pair"><div class="t">Good case</div><div class="track ref"><div class="fill co" style="width:calc((100% - 7.5rem)*.658)"></div><span class="val">₹3,028</span><i></i></div><div class="cap">Profit kept rises to ₹22.5, investors want 10.8%. That is 34% below.</div></div>
+<p class="big">Even the good case is well below the ₹4,600 price. To justify it, nearly everything has to go right for ten years.</p>
+</section>
+
+<section>
+<h2>What would prove me wrong</h2>
+<ul>
+<li>Profit kept stays at ₹22 or more per ₹100 for several quarters, because of better products and not one-off gains.</li>
+<li>Cash collected rises above the profit reported, and customers start paying faster.</li>
+<li>Data centres keep driving sales growth of 15% a year after 2029.</li>
+</ul>
+<p>What to watch next: the results due on 4 November 2026, the first under a new managing director. This page does not include anything after 21 October 2026.</p>
+</section>
+
+<section>
+<h2>Words explained</h2>
+<details><summary>Profit kept per ₹100 of sales</summary><p>Called the EBIT margin in finance. It is operating profit divided by sales, before interest and tax.</p></details>
+<details><summary>Return investors accept</summary><p>Called the discount rate or WACC. The yearly return needed to make owning the shares worth the risk.</p></details>
+<details><summary>Cash flow method</summary><p>Called a DCF. It adds up the cash the business should produce in future and converts it to today’s money.</p></details>
+<details><summary>Profit per share</summary><p>Called EPS. Total profit divided by the number of shares.</p></details>
+<details><summary>Analysts’ expectations</summary><p>Called consensus. The average forecast of the professional analysts who follow the company.</p></details>
+</section>
+
+<footer>Sources: S&amp;P Capital IQ Pro (21 October 2026) and my valuation model for FING9100. This is a student analysis for education and is not investment advice.</footer>
+</main>
+<script>
+var P=4600;
+function cols(id,vals,labs,f,cls){var e=document.getElementById(id),m=Math.max.apply(null,vals);e.innerHTML='';vals.forEach(function(v,i){var c=document.createElement('div');c.className='col';c.innerHTML='<div class="n">'+f(v)+'</div><div class="bar" style="height:'+(v/m*78)+'%"></div><div class="y">'+labs[i]+'</div>';e.appendChild(c)})}
+var Y=['2021','2022','2023','2024','2025','2026'];
+var D={rev:{v:[43.6,61.7,77.7,90.0,103.9,121.4],f:function(x){return '₹'+x.toFixed(0)+' bn'},c:'Sales grew about 2.8 times in five years, around 22.7% a year. 2021 was a Covid dip, so the starting point is low. Years end in March.'},
+eps:{v:[22.91,33.69,44.31,62.07,72.15,85.20],f:function(x){return '₹'+x.toFixed(0)},c:'Profit per share went up about 3.7 times, faster than sales, because the company kept more of each rupee sold.'}};
+function show(k){document.getElementById('b-rev').setAttribute('aria-pressed',k=='rev');document.getElementById('b-eps').setAttribute('aria-pressed',k=='eps');cols('chart',D[k].v,Y,D[k].f);document.getElementById('chartcap').textContent=D[k].c}
+document.getElementById('b-rev').onclick=function(){show('rev')};document.getElementById('b-eps').onclick=function(){show('eps')};
+show('rev');
+cols('cash',[67,75,84,73],['2023','2024','2025','2026'],function(x){return '₹'+x});
+var R=[['8.4%','8.4% (today’s price)',4600],['10.7%','10.7%',2385],['11.2%','11.2%',2165],['11.7%','11.7% (my view)',1983],['12.2%','12.2%',1831],['12.7%','12.7%',1702]];
+var rb=document.getElementById('rates');
+function pick(i){var r=R[i],v=r[2],pct=Math.round((1-v/P)*100);
+[].forEach.call(rb.children,function(b,j){b.setAttribute('aria-pressed',j==i)});
+document.getElementById('rv').textContent='A share is worth about ₹'+v.toLocaleString('en-IN');
+document.getElementById('rbar').style.width='calc((100% - 7.5rem)*'+(v/P)+')';document.getElementById('rval').textContent='₹'+v.toLocaleString('en-IN');
+document.getElementById('rt').textContent=i==0?'At 8.4% the maths matches today’s price. That is only 1.3 points more than a government bond pays, as if the company were almost risk free.':'That is '+pct+'% below today’s price. Wanting a higher return lowers what the shares are worth now.'}
+R.forEach(function(r,i){var b=document.createElement('button');b.textContent=r[1];b.setAttribute('aria-pressed','false');b.onclick=function(){pick(i)};rb.appendChild(b)});
+pick(3);
+</script>
+</body>
+</html>
